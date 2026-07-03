@@ -1,0 +1,22 @@
+:root {
+  /* Main colors */
+  --chat--color-primary: #7b341e;          /* Coffee brown */
+  --chat--color-primary-shade-50: #5c2412;
+  --chat--color-primary-shade-100: #3d160b;
+
+  /* Backgrounds */
+  --chat--window--background: #fff8e7;
+  --chat--message--bot--background: #ffffff;
+  --chat--message--user--background: #7b341e;
+  --chat--message--user--color: white;
+
+  /* Header */
+  --chat--header--background: #7b341e;
+  --chat--header--color: white;
+
+  /* Send button */
+  --chat--textarea--button--background: #7b341e;
+
+  /* Launcher button */
+  --chat--toggle--background: #7b341e;
+}
